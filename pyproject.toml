@@ -1,0 +1,10 @@
+[project]
+name = "langchain-agentic-chef-personal"
+version = "0.1.0"
+description = "Agent cuisine agentique s'appuyant sur LangChain et une base de connaissances locale"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "ipykernel>=7.2.0",
+]
